@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/icon-512.png" width="200" alt="Beige ROM Set icon"></p>
+
 # Beige ROM Set
 
 This is the ROM set for the **Beige** PC emulator: the firmware images Beige needs to emulate its machines and devices. That means motherboard BIOSes, video card BIOSes, disk controllers, network cards, sound cards, keyboard controllers, printers and more.

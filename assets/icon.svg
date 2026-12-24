@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="case" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5EDD8"/><stop offset="1" stop-color="#D6C6A0"/></linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A332A"/><stop offset="1" stop-color="#1F1B16"/></linearGradient>
+    <linearGradient id="leg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E4E4E4"/><stop offset="0.5" stop-color="#B8B8B8"/><stop offset="1" stop-color="#8E8E8E"/></linearGradient>
+    <radialGradient id="glass" cx="0.38" cy="0.32" r="0.75"><stop offset="0" stop-color="#9C97C4"/><stop offset="0.55" stop-color="#5A5683"/><stop offset="1" stop-color="#2E2B45"/></radialGradient>
+    <linearGradient id="die" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9C766"/><stop offset="1" stop-color="#A8822E"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#2B2418" flood-opacity="0.45"/></filter>
+  </defs>
+  <!-- Beige icon -->
+  <g transform="translate(6 6) scale(1.5)">
+    <rect x="14" y="14" width="228" height="228" rx="44" fill="url(#case)" stroke="#7D6E50" stroke-width="6"/>
+    <path transform="translate(81 54) scale(1.12)" fill-rule="evenodd" fill="#4A3F2E" d="M0 0H50C70 0 80 10 80 25C80 36 73 43 64 46C76 49 84 57 84 71C84 89 71 100 50 100H0V92H10V8H0ZM32 9H46C55 9 59 15 59 24C59 34 54 41 45 41H32ZM32 51H48C58 51 63 58 63 70C63 83 57 91 47 91H32Z"/>
+    <line x1="40" y1="186" x2="216" y2="186" stroke="#B5A47F" stroke-width="3"/>
+    <rect x="96" y="200" width="100" height="12" rx="5" fill="#4A3F2E"/>
+    <circle cx="64" cy="206" r="12" fill="#43C463" stroke="#2E8A45" stroke-width="3"/>
+  </g>
+  <!-- EPROM chip -->
+  <g transform="translate(268 298) rotate(-9 113 85)" filter="url(#shadow)">
+    <g fill="url(#leg)" stroke="#6E6E6E" stroke-width="1.5">
+      <rect x="10.0" y="2" width="12" height="22" rx="2"/>
+      <rect x="10.0" y="146" width="12" height="22" rx="2"/>
+      <rect x="34.2" y="2" width="12" height="22" rx="2"/>
+      <rect x="34.2" y="146" width="12" height="22" rx="2"/>
+      <rect x="58.5" y="2" width="12" height="22" rx="2"/>
+      <rect x="58.5" y="146" width="12" height="22" rx="2"/>
+      <rect x="82.8" y="2" width="12" height="22" rx="2"/>
+      <rect x="82.8" y="146" width="12" height="22" rx="2"/>
+      <rect x="107.0" y="2" width="12" height="22" rx="2"/>
+      <rect x="107.0" y="146" width="12" height="22" rx="2"/>
+      <rect x="131.2" y="2" width="12" height="22" rx="2"/>
+      <rect x="131.2" y="146" width="12" height="22" rx="2"/>
+      <rect x="155.5" y="2" width="12" height="22" rx="2"/>
+      <rect x="155.5" y="146" width="12" height="22" rx="2"/>
+      <rect x="179.8" y="2" width="12" height="22" rx="2"/>
+      <rect x="179.8" y="146" width="12" height="22" rx="2"/>
+      <rect x="204.0" y="2" width="12" height="22" rx="2"/>
+      <rect x="204.0" y="146" width="12" height="22" rx="2"/>
+    </g>
+    <rect x="0" y="20" width="226" height="130" rx="10" fill="url(#body)" stroke="#0F0D0A" stroke-width="3"/>
+    <path d="M0 68 A17 17 0 0 1 0 102 Z" fill="#0F0D0A"/>
+    <circle cx="20" cy="132" r="5" fill="#5C5244"/>
+    <!-- ceramic frame + quartz UV window -->
+    <rect x="34" y="42" width="78" height="86" rx="8" fill="#4A4239" stroke="#14110D" stroke-width="2"/>
+    <circle cx="73" cy="85" r="31" fill="url(#glass)" stroke="#1A1828" stroke-width="3"/>
+    <rect x="61" y="74" width="24" height="22" rx="2" fill="url(#die)" stroke="#6E5420" stroke-width="1.5"/>
+    <path d="M55 70 A24 24 0 0 1 77 60" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round"/>
+    <!-- beige label -->
+    <rect x="124" y="40" width="88" height="90" rx="7" fill="url(#case)" stroke="#7D6E50" stroke-width="3"/>
+    <text x="168" y="92" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="34" fill="#4A3F2E">ROM</text>
+    <line x1="136" y1="104" x2="200" y2="104" stroke="#B5A47F" stroke-width="2"/>
+    <text x="168" y="121" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="13" fill="#7D6E50">27C256</text>
+  </g>
+</svg>
